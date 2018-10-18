@@ -14,13 +14,13 @@ For now the App's Objects are platform depended.
 
 ***
 ### **In house Objects**
-`class SeatingChart{
-   furniture[],
-   procedures[],
-   groups[],
-   title:string,
-   id:number,
-   uid:string(platform specific),
-   sectionId:string(platform specific),
-   isDefault:boolean 
+`class SeatingChart(){
+   let furniture[],
+   let procedures[],
+   let groups[],
+   let title:string,
+   let id:number,
+   let uid:string(platform specific),
+   let sectionId:string(platform specific),
+   let isDefault:boolean 
 } `
