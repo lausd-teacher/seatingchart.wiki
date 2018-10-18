@@ -14,7 +14,7 @@ For now the App's Objects are platform depended.
 
 ***
 ### **In house Objects**
-[class]() SeatingChart(){\
+class SeatingChart(){\
    let furniture[],\
    let procedures[],\
    let groups[],\
@@ -25,7 +25,7 @@ For now the App's Objects are platform depended.
    let isDefault:boolean
 }
 
-[class]()Furniture/Desks(){\
+class Furniture/Desks(){\
 top:number\
 left:number\
 rotation:number\
@@ -33,6 +33,14 @@ seats[]: Seat{   position:number   student:string   }\
 type:string(desk)\
 kind:string(double, single)\
 borderColor:string\
-bgColor:string}
+bgColor:string }
 
+class Procedure(){\
+sec:number (number of secs for transitions),\
+instruction:string (instruction for students to follow) }
 
+class Groups(){
+ gradingGroups:SchoologyGradingGroup,\
+color:string,\
+title:string,
+description:string }
