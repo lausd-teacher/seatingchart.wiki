@@ -29,4 +29,10 @@ For now the App's Objects are platform depended.
 top:number\
 left:number\
 rotation:number\
-seats[]: Seat{   position:number   student:string   }
+seats[]: Seat{   position:number   student:string   }\
+type:string(desk)\
+kind:string(double, single)\
+borderColor:string\
+bgColor:string}
+
+
