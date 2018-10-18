@@ -24,3 +24,9 @@ For now the App's Objects are platform depended.
    let sectionId:string(platform specific),\
    let isDefault:boolean
 }
+
+[class]()Furniture/Desks(){\
+top:number\
+left:number\
+rotation:number\
+seats[]: Seat{\   position:number\   student:string\   }
