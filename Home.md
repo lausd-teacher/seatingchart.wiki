@@ -6,4 +6,21 @@ I want to keep the client sufficiently agnostic so that it may be implemented on
 
 ### **Objects**
 For now the App's Objects are platform depended.
+[Course is based on Schoology - course section](https://developers.schoology.com/api-documentation/rest-api-v1/course-section);
+[Students is based on Schoology -enrollment ](https://developers.schoology.com/api-documentation/rest-api-v1/enrollment)
+[Teacher is based on Schoology - user](https://developers.schoology.com/api-documentation/rest-api-v1/user)
+[Groups is based on Schoology - gradingGroups](https://developers.schoology.com/api-documentation/rest-api-v1/grading-groups)
 
+
+***
+### **In house Objects**
+`SeatingChart{
+   furniture[],
+   procedures[],
+   groups[],
+   title:string,
+   id:number,
+   uid:string(platform specific),
+   sectionId:string(platform specific),
+   isDefault:boolean 
+} `
