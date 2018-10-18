@@ -14,7 +14,7 @@ For now the App's Objects are platform depended.
 
 ***
 ### **In house Objects**
-` class SeatingChart(){\
+[class]() SeatingChart(){\
    let furniture[],\
    let procedures[],\
    let groups[],\
@@ -22,5 +22,5 @@ For now the App's Objects are platform depended.
    let id:number,\
    let uid:string(platform specific),\
    let sectionId:string(platform specific),\
-   let isDefault:boolean 
-} `
+   let isDefault:boolean\ 
+}
