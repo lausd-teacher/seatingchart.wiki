@@ -14,7 +14,7 @@ For now the App's Objects are platform depended.
 
 ***
 ### **In house Objects**
-`class SeatingChart(){
+` class SeatingChart(){
    let furniture[],
    let procedures[],
    let groups[],
